@@ -1,1 +1,14 @@
-Welcome to the eac wiki!
+# Plateforme interministérielle EAC 
+
+> L'éducation artistique et culturelle à portée de main 
+
+Améliorer la visibilité des dispositifs d'EAC et faciliter la mise en relation directe des acteurs.
+
+Le ministère de la culture et celui de l'éducation nationale font de la généralisation des dispositifs d'Éducation artistique et culturelle à l'ensemble des élèves une priorité nationale. Cet objectif pâtit actuellement de l'absence d'une information qualifiée et partagée, permettant aux acteurs scolaires (enseignants, chefs d'établissement) et culturels (chargés des publics, du développement de l'offre éducative) de saisir toutes les opportunités existantes dans les territoires. Ces acteurs témoignent en effet de l'existante d'une information abondante, mais clairsemée, et finalement d'un manque de transparence sur les actions pouvant être développées : leur besoin est à la fois de pouvoir identifier efficacement les personnes qualifiées pour monter ces projets et de nouer les « bons » partenariats (adéquation de l'action envisagée aux publics scolaires). 
+
+## Une plateforme contributive pour révéler et partager l'information 
+
+Pour répondre à ce manque d'information qualifiée et partagée, une plateforme est conçue pour rendre visible à la fois les structures culturelles actives dans les territoires, les établissements scolaires, ainsi que les actions associant ces institutions. Par la mise en lumière des initiatives existantes, cette plateforme facilitera la mise en relation des établissements culturels et scolaires au service de l'Éducation artistique et culturelle. Tout en conservant la vision sur les grandes structures à rayonnement national, elle contribuera à valoriser l'offre culturelle locale. 
+Pour les acteurs culturels (établissements, associations, lieux publics ou privés…), cette plateforme offrira une vitrine de leur savoir-faire dans ce domaine et pourra ainsi directement alimenter leurs échanges avec les pouvoirs publics (collectivités territoriales, rectorats, DRAC…) en leur épargnant des procédures de reporting fastidieuses. Elle leur permettra en outre d'asseoir leur crédibilité en matière d'offre éducative dans leurs démarches auprès de nouveaux établissements. 
+
+Pour les acteurs scolaires (enseignants), la plateforme offrira les ressources permettant de prendre connaissance des possibilités existantes : fonctionnalités permettant la recherche rapide, repérage des partenaires culturels potentiels, d'établissements scolaires impliqués dans le type d'action envisagée, des sources de financement possibles. La plateforme proposera enfin des outils permettant de faciliter le montage de ces actions : édition de fiches pouvant être soumises à leur conseil d'administration, solutions de mutualisations de ressources pour le financement des actions (« cagnottes »), mise en relation rapide et efficace avec les personnes compétentes dans les structures culturelles. 
