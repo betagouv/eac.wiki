@@ -13,4 +13,4 @@ Pour les acteurs culturels (établissements, associations, lieux publics ou priv
 
 Pour les acteurs scolaires (enseignants), la plateforme offrira les ressources permettant de prendre connaissance des possibilités existantes : fonctionnalités permettant la recherche rapide, repérage des partenaires culturels potentiels, d'établissements scolaires impliqués dans le type d'action envisagée, des sources de financement possibles. La plateforme proposera enfin des outils permettant de faciliter le montage de ces actions : édition de fiches pouvant être soumises à leur conseil d'administration, solutions de mutualisations de ressources pour le financement des actions (« cagnottes »), mise en relation rapide et efficace avec les personnes compétentes dans les structures culturelles. 
 
-[Version PDF](https://github.com/betagouv/eac/files/2057176/Plateforme.interministerielle.EAC.pdf)
+[Version PDF](https://github.com/betagouv/eac/files/2070147/Plateforme.interministerielle.EAC.pdf)
