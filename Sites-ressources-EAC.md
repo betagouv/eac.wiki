@@ -15,3 +15,4 @@
 - http://www.jeune66.fr/1571-pdeac.htm
 - http://www.ode.essonne.fr/s3e/index.xhtml
 - https://openagenda.com/agendas
+- https://data.opendatasoft.com/explore/dataset/sirene@public/
