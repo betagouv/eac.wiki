@@ -21,7 +21,8 @@
 - https://www.data.gouv.fr/fr/datasets/principales-structures-culturelles-dans-la-region-pays-de-la-loire/
 - https://www.messortiesculture.com/
 - http://www.idfutees.com/A-voir/Lieux-culturels/Lieux-culturels
-- Actualité EAC à Rennes : http://www.ac-rennes.fr/pid34645/actualites.html?pid=34645&page=0&formSubmitted=1&subcat=19251&month=0&year=0&submit=#resultat
+- Actualité EAC à AC Rennes : http://www.ac-rennes.fr/pid34645/actualites.html?pid=34645&page=0&formSubmitted=1&subcat=19251&month=0&year=0&submit=#resultat
+- Actions EAC à AC Bordeaux : http://www.ac-bordeaux.fr/cid130252/actions-academiques-pour-annee-2018-2019.html
 
 ### Agenda Culturel
 
