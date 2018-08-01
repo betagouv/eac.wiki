@@ -24,6 +24,7 @@
 - http://www.idfutees.com/A-voir/Lieux-culturels/Lieux-culturels
 - Actualité EAC à AC Rennes : http://www.ac-rennes.fr/pid34645/actualites.html?pid=34645&page=0&formSubmitted=1&subcat=19251&month=0&year=0&submit=#resultat
 - Actions EAC à AC Bordeaux : http://www.ac-bordeaux.fr/cid130252/actions-academiques-pour-annee-2018-2019.html
+- Bulletin officiel de l'education nationale (2013) sur les parcours EAC : http://www.education.gouv.fr/pid25535/bulletin_officiel.html?cid_bo=71673
 
 ### Agenda Culturel
 
