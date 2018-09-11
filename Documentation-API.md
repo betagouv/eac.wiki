@@ -2,6 +2,10 @@ L'API met à disposition des ressources systèmes et utilisateurs.
 
 Cette documentation fourni des fonctionnalité API orientées utilisateurs.
 
+## Récupérer tous les acteurs de la base de données
+
+`https://api.education-artistique-culturelle.fr/actors/search?limit=0&format=csv`
+
 
 ## Récupérer les acteurs à 50km autour de chaque ville pilote
 
