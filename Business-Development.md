@@ -6,6 +6,7 @@
 * Les fichiers collectés (ex: pdf) auprès acteurs culturels
 La plateforme [MailJet](https://app.mailjet.com/campaigns) est utilisée pour les envois massifs de mails (les accès sont disponibles [ici](https://owncloud.data.gouv.fr/apps/files/?dir=/EAC&fileid=64940)).
 
-Formulaire de création d’un acteur : https://education-artistique-culturelle.fr/actor/create
-Les données disponibles sur la plateforme peuvent être téléchargées [ici](https://github.com/betagouv/eac/wiki/Documentation-API).
+# Lien utiles
+* Formulaire de création d’un acteur : https://education-artistique-culturelle.fr/actor/create
+* Les données disponibles sur la plateforme peuvent être téléchargées [ici](https://github.com/betagouv/eac/wiki/Documentation-API).
 
