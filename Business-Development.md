@@ -3,8 +3,12 @@
 * **[Inactif]** Historique des échanges avec les acteurs culturels
     * [Chateau Thierry](https://hackmd.io/UMBcVpF_Q_KW_GJK6W3IWw)
     * A compléter par Vincent
-* Les fichiers collectés (ex: pdf) auprès acteurs culturels
+* Les fichiers collectés (ex: pdf) auprès acteurs culturels - lien nextcloud à compléter
+
 La plateforme [MailJet](https://app.mailjet.com/campaigns) est utilisée pour les envois massifs de mails (les accès sont disponibles [ici](https://owncloud.data.gouv.fr/apps/files/?dir=/EAC&fileid=64940)).
+
+Messagerie contact générique EAC : https://messagerie.culture.fr/
+(les accès sont disponibles [ici](https://owncloud.data.gouv.fr/apps/files/?dir=/EAC&fileid=64940)).
 
 # Lien utiles
 * Formulaire de création d’un acteur : https://education-artistique-culturelle.fr/actor/create
