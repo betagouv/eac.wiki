@@ -8,5 +8,5 @@ Les messages de type _chat_ se déroulent sur [le Slack dédié](https://startup
 
 Les tâches en cours sont [sur le Trello](https://trello.com/b/iR7aHAnL/principal).
 
-Les boites mails beta.gouv.fr sont sur mail.beta.gouv.fr.
+Les boites mails beta.gouv.fr sont sur https://mail.beta.gouv.fr.
 
