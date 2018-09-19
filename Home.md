@@ -6,7 +6,7 @@ Les dossiers et fichiers partagés à titre privé (ou non anonymisés) sont dis
 
 Les messages de type _chat_ se déroulent sur [le Slack dédié](https://startups-detat.slack.com/).
 
-Les tâches en cours sont [sur le Trello](https://trello.com/b/iR7aHAnL/principal).
+Les tâches de développement en cours sont [sur le Trello Principal](https://trello.com/b/iR7aHAnL/principal) ; celles sur le déploiement territorial sont [sur le Trello Déploiement](https://trello.com/b/bYfoDFTS/d%C3%A9ploiement).
 
 Les boites mails beta.gouv.fr sont sur https://mail.beta.gouv.fr.
 
