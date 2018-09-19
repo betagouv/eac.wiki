@@ -2,4 +2,7 @@
 
 Plus d'information sur L'EAC et sur le Parcours EAC sur http://www.education.gouv.fr/cid20725/l-education-artistique-et-culturelle.html.
 
-Les dossiers et fichiers partagés à titre privé (ou non anonymisés) sont disponible sur le [NextCloud d'Etalab](https://owncloud.data.gouv.fr/apps/files/?dir=/EAC)
+Les dossiers et fichiers partagés à titre privé (ou non anonymisés) sont disponible sur le [NextCloud d'Etalab](https://owncloud.data.gouv.fr/apps/files/?dir=/EAC).
+
+Les messages de type _chat_ se déroulent sur [le Slack dédié](https://startups-detat.slack.com/).
+
