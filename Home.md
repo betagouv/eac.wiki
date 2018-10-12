@@ -11,3 +11,5 @@ Plus d'information sur L'EAC et sur le Parcours EAC sur http://www.education.gou
 📥 Les boites mails beta.gouv.fr sont sur https://mail.beta.gouv.fr.
 
 📹 Les _standup meeting_ quotidiens on lieu à 9h30 sur https://meet.jit.si/eac.
+
+📊 Les statistiques sont disponible [sur le Piwik de DataGouv](stats.data.gouv.fr/index.php?idSite=61)
